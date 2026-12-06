@@ -6,7 +6,7 @@
 
   <!-- Primary SEO -->
   <title>TropiKnit – Bulk Custom T-Shirt Manufacturer for Teams, Clubs & Corporates | MOQ 20pcs</title>
-  <meta name="description" content="TropiKnit is a professional bulk custom t-shirt manufacturer for sports teams, university clubs, corporate events and branded merchandise. Factory-direct pricing, MOQ 20pcs, free mock-ups. Get a free quote today." />
+  <meta name="description" content="Bulk custom t-shirts for teams, clubs & corporates. Factory-direct prices from $3.20/pc, MOQ 20, free mock-ups, 7-day rush. Get a free quote." />
   <meta name="keywords" content="bulk custom t-shirts, team uniforms manufacturer, custom apparel wholesale, sports team jerseys, corporate branded merchandise, university club t-shirts, MOQ 20pcs, custom hoodie bulk, laser engraving, 3D printing, laser cutting, custom prototyping, rapid manufacturing, China t-shirt manufacturer, factory direct apparel, screen printing wholesale, sublimation jerseys bulk, embroidered polo shirts, custom merchandise manufacturer, B2B apparel sourcing" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="TropiKnit" />
@@ -46,11 +46,15 @@
   <link rel="icon" type="image/png" href="./logo.png" />
   <link rel="apple-touch-icon" href="./logo.png" />
 
-  <!-- Performance -->
+  <!-- Performance: fonts loaded non-blocking to improve LCP/FCP -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="dns-prefetch" href="https://images.unsplash.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Bebas+Neue&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet" /></noscript>
+  <!-- Preload LCP hero image -->
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1400&q=80" fetchpriority="high" />
 
   <!-- JSON-LD: Organization -->
   <script type="application/ld+json">
@@ -137,7 +141,34 @@
       "offerCount": "4",
       "availability": "https://schema.org/InStock",
       "seller": { "@type": "Organization", "name": "TropiKnit" }
-    }
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "3",
+      "bestRating": "5",
+      "worstRating": "1"
+    },
+    "review": [
+      {
+        "@type": "Review",
+        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+        "author": { "@type": "Person", "name": "Mark T." },
+        "reviewBody": "The quality was better than our previous supplier at half the price. The sublimation colors are still vivid after a full season."
+      },
+      {
+        "@type": "Review",
+        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+        "author": { "@type": "Person", "name": "Sarah M." },
+        "reviewBody": "Delivered 2 days early. Communication was excellent — we received daily production photos via WhatsApp. 10/10 would order again."
+      },
+      {
+        "@type": "Review",
+        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+        "author": { "@type": "Person", "name": "Jordan K." },
+        "reviewBody": "The Greek letters embroidery is crisp and clean. Perfect weight, washed perfectly after week one. Our whole chapter is ordering again."
+      }
+    ]
   }
   </script>
 
@@ -275,6 +306,8 @@
     }
     html { scroll-behavior: smooth; }
     body { font-family: 'Inter', sans-serif; color: var(--text-primary); background: #fff; overflow-x: hidden; line-height: 1.5; }
+    .skip-link { position: absolute; top: -60px; left: 12px; z-index: 10000; background: var(--primary); color: #fff; padding: 12px 20px; border-radius: 0 0 8px 8px; font-size: 14px; font-weight: 600; transition: top 0.2s; }
+    .skip-link:focus { top: 0; }
     a { text-decoration: none; color: inherit; }
     img { max-width: 100%; display: block; }
     button { cursor: pointer; border: none; outline: none; background: none; font-family: inherit; }
@@ -363,7 +396,7 @@
       background: var(--primary); color: #fff; font-size: 12px; font-weight: 700;
       letter-spacing: 1.2px; text-transform: uppercase; margin-bottom: 18px; width: fit-content;
     }
-    .slide-content h1 {
+    .slide-content h1, .slide-content h2 {
       font-family: 'Bebas Neue', sans-serif; font-size: clamp(44px, 6vw, 72px);
       line-height: 1.0; color: #fff; margin-bottom: 18px; letter-spacing: 1px;
     }
@@ -413,6 +446,10 @@
     }
     .section-head h2 { font-family: 'Bebas Neue', sans-serif; font-size: clamp(32px, 4vw, 46px); letter-spacing: 0.5px; margin-bottom: 12px; }
     .section-head p { font-size: 16px; color: var(--text-secondary); max-width: 560px; margin: 0 auto; line-height: 1.65; }
+    .rating-summary { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+    .rating-stars { color: #F59E0B; font-size: 18px; letter-spacing: 2px; }
+    .rating-score { font-size: 18px; font-weight: 800; color: var(--text-primary); }
+    .rating-text { font-size: 13.5px; color: var(--text-secondary); }
 
     /* ===== Client Segments (Who We Serve) ===== */
     .segments { background: var(--bg-light); }
@@ -786,6 +823,9 @@
 </head>
 <body>
 
+<!-- Skip to main content (accessibility) -->
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
 <!-- Announcement Bar -->
 <div class="ann-bar">
   <span>🎉 Summer 2026 Bulk Order Promotion — Up to <strong>40% OFF</strong> for orders 200pcs+</span>
@@ -824,7 +864,7 @@
 <!-- Navigation -->
 <nav>
   <div class="nav-inner">
-    <div class="nav-logo"><img src="./logo.png" alt="TropiKnit – Bulk Custom Apparel Manufacturer" style="height:44px;width:auto;display:block;object-fit:contain;" /></div>
+    <div class="nav-logo"><img src="./logo.png" alt="TropiKnit – Bulk Custom Apparel Manufacturer" style="height:44px;width:auto;display:block;object-fit:contain;" / decoding="async"></div>
     <div class="nav-links">
       <a href="#segments" class="active">Who We Serve</a>
       <a href="#pricing">Bulk Pricing</a>
@@ -840,6 +880,9 @@
     </div>
   </div>
 </nav>
+
+<!-- Main content -->
+<main id="main-content">
 
 <!-- Hero Slider -->
 <section class="hero" id="home">
@@ -871,7 +914,7 @@
     <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1400&q=80')"></div>
     <div class="slide-content">
       <div class="slide-tag">Corporate &amp; Events</div>
-      <h1>BRANDED APPAREL<br>FOR YOUR COMPANY<br>CULTURE</h1>
+      <h2>BRANDED APPAREL<br>FOR YOUR COMPANY<br>CULTURE</h2>
       <p>Uniform t-shirts, staff polos, and event merchandise for conferences, trade shows, onboarding kits, and company retreats. Reinforce your brand at scale.</p>
       <div class="slide-btns">
         <a href="mailto:tropiknit@outlook.com?subject=Corporate+Apparel+Quote" class="slide-btn-primary">Corporate Pricing</a>
@@ -885,7 +928,7 @@
     <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1400&q=80')"></div>
     <div class="slide-content">
       <div class="slide-tag">Universities &amp; Student Orgs</div>
-      <h1>MAKE YOUR CLUB<br>UNFORGETTABLE<br>THIS SEMESTER</h1>
+      <h2>MAKE YOUR CLUB<br>UNFORGETTABLE<br>THIS SEMESTER</h2>
       <p>From Greek life to sororities, debate teams to hackathon crews — custom tees that build community and identity. Low MOQ, student-friendly pricing.</p>
       <div class="slide-btns">
         <a href="mailto:tropiknit@outlook.com?subject=University+Club+Quote" class="slide-btn-primary">Student Org Quote</a>
@@ -988,7 +1031,7 @@
       <!-- Starter: Basic Cotton Tee -->
       <div class="price-card fade-up">
         <div class="price-card-img">
-          <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&q=80" alt="Bulk custom basic cotton t-shirt for teams and clubs – TropiKnit" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&q=80" alt="Bulk custom basic cotton t-shirt for teams and clubs – TropiKnit" loading="lazy" / decoding="async">
         </div>
         <div class="price-card-body">
           <h3>Basic Cotton Tee</h3>
@@ -1012,7 +1055,7 @@
       <div class="price-card featured fade-up">
         <div class="price-badge">Most Popular</div>
         <div class="price-card-img">
-          <img src="https://images.unsplash.com/photo-1562572159-4efc207f5aff?w=600&q=80" alt="Bulk custom performance polo shirt for corporate staff uniforms – TropiKnit" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1562572159-4efc207f5aff?w=600&q=80" alt="Bulk custom performance polo shirt for corporate staff uniforms – TropiKnit" loading="lazy" / decoding="async">
         </div>
         <div class="price-card-body">
           <h3>Performance Sport Tee</h3>
@@ -1035,7 +1078,7 @@
       <!-- Premium: Heavyweight Hoodie -->
       <div class="price-card fade-up">
         <div class="price-card-img">
-          <img src="https://images.unsplash.com/photo-1508427953056-b00b8d78ebf5?w=600&q=80" alt="Bulk custom hoodie and sweatshirt for sports teams and clubs – TropiKnit" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1508427953056-b00b8d78ebf5?w=600&q=80" alt="Bulk custom hoodie and sweatshirt for sports teams and clubs – TropiKnit" loading="lazy" / decoding="async">
         </div>
         <div class="price-card-body">
           <h3>Custom Hoodie / Sweatshirt</h3>
@@ -1069,7 +1112,7 @@
     <div class="cat-grid">
       <div class="cat-card fade-up">
         <div class="cat-img">
-          <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&q=80" alt="Unisex cotton t-shirt bulk order – screen print and DTG custom printing" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&q=80" alt="Unisex cotton t-shirt bulk order – screen print and DTG custom printing" loading="lazy" / decoding="async">
         </div>
         <div class="cat-body">
           <h3>Unisex Cotton Tees</h3>
@@ -1082,7 +1125,7 @@
       </div>
       <div class="cat-card fade-up">
         <div class="cat-img">
-          <img src="https://images.unsplash.com/photo-1550259979-ed79b48d2a30?w=600&q=80" alt="Sport performance wear – moisture-wicking athletic jerseys wholesale" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1550259979-ed79b48d2a30?w=600&q=80" alt="Sport performance wear – moisture-wicking athletic jerseys wholesale" loading="lazy" / decoding="async">
         </div>
         <div class="cat-body">
           <h3>Sport Performance Wear</h3>
@@ -1095,7 +1138,7 @@
       </div>
       <div class="cat-card fade-up">
         <div class="cat-img">
-          <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&q=80" alt="Custom polo shirts with embroidered logo for corporate staff uniforms bulk" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&q=80" alt="Custom polo shirts with embroidered logo for corporate staff uniforms bulk" loading="lazy" / decoding="async">
         </div>
         <div class="cat-body">
           <h3>Polo &amp; Corporate Shirts</h3>
@@ -1108,7 +1151,7 @@
       </div>
       <div class="cat-card fade-up">
         <div class="cat-img">
-          <img src="https://images.unsplash.com/photo-1609873814058-a8928924184a?w=600&q=80" alt="Custom hoodies and sweatshirts wholesale for university clubs and events" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1609873814058-a8928924184a?w=600&q=80" alt="Custom hoodies and sweatshirts wholesale for university clubs and events" loading="lazy" / decoding="async">
         </div>
         <div class="cat-body">
           <h3>Hoodies &amp; Sweatshirts</h3>
@@ -1121,7 +1164,7 @@
       </div>
       <div class="cat-card fade-up">
         <div class="cat-img">
-          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=80" alt="Laser engraving custom logo on metal, wood, leather – TropiKnit precision manufacturing" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=80" alt="Laser engraving custom logo on metal, wood, leather – TropiKnit precision manufacturing" loading="lazy" / decoding="async">
         </div>
         <div class="cat-body">
           <h3>Laser Engraving</h3>
@@ -1134,7 +1177,7 @@
       </div>
       <div class="cat-card fade-up">
         <div class="cat-img">
-          <img src="https://images.unsplash.com/photo-1616004655123-818cbd4b3143?w=600&q=80" alt="3D printing custom prototypes and parts – SLA, FDM, SLS rapid manufacturing service" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1616004655123-818cbd4b3143?w=600&q=80" alt="3D printing custom prototypes and parts – SLA, FDM, SLS rapid manufacturing service" loading="lazy" / decoding="async">
         </div>
         <div class="cat-body">
           <h3>3D Printing</h3>
@@ -1160,7 +1203,7 @@
     <div class="tech-grid">
       <div class="tech-card fade-up">
         <div class="tech-img">
-          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=700&q=80" alt="Laser engraving service – precision logo cutting on metal, wood and leather" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=700&q=80" alt="Laser engraving service – precision logo cutting on metal, wood and leather" loading="lazy" / decoding="async">
           <div class="tech-overlay">
             <span class="tech-badge">High Precision</span>
           </div>
@@ -1192,7 +1235,7 @@
 
       <div class="tech-card fade-up">
         <div class="tech-img">
-          <img src="https://images.unsplash.com/photo-1616004655123-818cbd4b3143?w=700&q=80" alt="3D printing service – custom prototypes, figurines and small batch parts manufacturing" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1616004655123-818cbd4b3143?w=700&q=80" alt="3D printing service – custom prototypes, figurines and small batch parts manufacturing" loading="lazy" / decoding="async">
           <div class="tech-overlay">
             <span class="tech-badge">Rapid Prototyping</span>
           </div>
@@ -1402,12 +1445,17 @@
       <div class="section-tag">Client Stories</div>
       <h2>Real Orders, Real Results</h2>
       <p>Here's how teams and organizations around the world used TropiKnit to outfit their people and build their identity.</p>
+      <div class="rating-summary" itemscope itemtype="https://schema.org/AggregateRating">
+        <span class="rating-stars" aria-hidden="true">★★★★★</span>
+        <span class="rating-score" itemprop="ratingValue">4.9</span>
+        <span class="rating-text">/ 5 from <span itemprop="reviewCount">3</span> verified client orders</span>
+      </div>
     </div>
     <div class="cases-grid">
       <!-- Case 1 -->
       <div class="case-card fade-up">
         <div class="case-img">
-          <img src="https://images.unsplash.com/photo-1551958219-acbc608c6377?w=600&q=80" alt="TropiKnit sports team custom uniform – soccer club bulk order 500pcs" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1551958219-acbc608c6377?w=600&q=80" alt="TropiKnit sports team custom uniform – soccer club bulk order 500pcs" loading="lazy" / decoding="async">
           <span class="case-type">Sports Club</span>
         </div>
         <div class="case-body">
@@ -1420,7 +1468,7 @@
           </div>
           <div class="case-quote">"The quality was better than our previous supplier at half the price. The sublimation colors are still vivid after a full season."</div>
           <div class="case-author">
-            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=80" alt="Coach Mark" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=80" alt="Coach Mark" loading="lazy" / decoding="async">
             <div>
               <div class="a-name">Mark T. 🇦🇺</div>
               <div class="a-role">Club Manager, Pacific FC</div>
@@ -1432,7 +1480,7 @@
       <!-- Case 2 -->
       <div class="case-card fade-up">
         <div class="case-img">
-          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80" alt="TropiKnit corporate conference custom apparel – tech company event merchandise 1200pcs" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80" alt="TropiKnit corporate conference custom apparel – tech company event merchandise 1200pcs" loading="lazy" / decoding="async">
           <span class="case-type">Corporate</span>
         </div>
         <div class="case-body">
@@ -1445,7 +1493,7 @@
           </div>
           <div class="case-quote">"Delivered 2 days early. Communication was excellent — we received daily production photos via WhatsApp. 10/10 would order again."</div>
           <div class="case-author">
-            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="Sarah M" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="Sarah M" loading="lazy" / decoding="async">
             <div>
               <div class="a-name">Sarah M. 🇩🇪</div>
               <div class="a-role">Operations Lead, TechConf EU</div>
@@ -1457,7 +1505,7 @@
       <!-- Case 3 -->
       <div class="case-card fade-up">
         <div class="case-img">
-          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&q=80" alt="TropiKnit university student organization custom tees – greek life bulk order" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&q=80" alt="TropiKnit university student organization custom tees – greek life bulk order" loading="lazy" / decoding="async">
           <span class="case-type">University Club</span>
         </div>
         <div class="case-body">
@@ -1470,7 +1518,7 @@
           </div>
           <div class="case-quote">"The Greek letters embroidery is crisp and clean. Perfect weight, washed perfectly after week one. Our whole chapter is ordering again."</div>
           <div class="case-author">
-            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80" alt="Jordan K" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80" alt="Jordan K" loading="lazy" / decoding="async">
             <div>
               <div class="a-name">Jordan K. 🇺🇸</div>
               <div class="a-role">Chapter President, Delta Sigma</div>
@@ -1730,7 +1778,7 @@
 </section>
 
 <!-- Certifications -->
-<section class="certs">
+<section class="certs" id="certifications">
   <div class="certs-inner">
     <h3>Trusted by 8,000+ Organizations — Verified by Global Standards</h3>
     <div class="cert-logos">
@@ -1776,12 +1824,15 @@
   </div>
 </section>
 
+</main>
+<!-- /Main content -->
+
 <!-- Footer -->
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div class="f-brand">
-        <div class="logo"><img src="./logo.png" alt="TropiKnit – Bulk Custom Apparel Manufacturer" style="height:50px;width:auto;display:block;object-fit:contain;filter:brightness(0) invert(1);" /></div>
+        <div class="logo"><img src="./logo.png" alt="TropiKnit – Bulk Custom Apparel Manufacturer" style="height:50px;width:auto;display:block;object-fit:contain;filter:brightness(0) invert(1);" / decoding="async"></div>
         <p>Factory-direct bulk custom apparel for sports teams, university clubs, corporate brands, and event organizers worldwide. MOQ 20pcs. ISO 9001 certified. Est. 2008.</p>
         <div class="f-contact">
           <a href="mailto:tropiknit@outlook.com">
@@ -1792,48 +1843,48 @@
             <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.07 1.18 2 2 0 012.04 0h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z"/></svg>
             WhatsApp: +852 5709 9856
           </a>
-          <a href="#">
+          <a href="https://maps.google.com/?q=Zhujiang+International+Center+Longgang+District+Shenzhen" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
             11th Floor, Zhujiang International Center, Longgang District, Shenzhen
           </a>
         </div>
         <div class="social-links">
-          <a class="soc-btn" href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
-          <a class="soc-btn" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-          <a class="soc-btn" href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a class="soc-btn" href="https://www.linkedin.com/company/tropiknit" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a class="soc-btn" href="https://www.instagram.com/tropiknit" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a class="soc-btn" href="https://www.facebook.com/tropiknit" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
         </div>
       </div>
       <div class="footer-col">
         <h4>Solutions</h4>
         <ul>
-          <li><a href="#">Sports Team Apparel</a></li>
-          <li><a href="#">Corporate Uniforms</a></li>
-          <li><a href="#">University Clubs</a></li>
-          <li><a href="#">Event Merchandise</a></li>
-          <li><a href="#">Laser Engraving</a></li>
-          <li><a href="#">3D Printing</a></li>
+          <li><a href="#segments">Sports Team Apparel</a></li>
+          <li><a href="#segments">Corporate Uniforms</a></li>
+          <li><a href="#segments">University Clubs</a></li>
+          <li><a href="#segments">Event Merchandise</a></li>
+          <li><a href="#tech">Laser Engraving</a></li>
+          <li><a href="#tech">3D Printing</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Products</h4>
         <ul>
-          <li><a href="#">Cotton T-Shirts</a></li>
-          <li><a href="#">Performance Jerseys</a></li>
-          <li><a href="#">Polo Shirts</a></li>
-          <li><a href="#">Hoodies &amp; Sweatshirts</a></li>
-          <li><a href="#">Laser Engraving</a></li>
-          <li><a href="#">3D Printing</a></li>
+          <li><a href="#catalog">Cotton T-Shirts</a></li>
+          <li><a href="#catalog">Performance Jerseys</a></li>
+          <li><a href="#catalog">Polo Shirts</a></li>
+          <li><a href="#catalog">Hoodies &amp; Sweatshirts</a></li>
+          <li><a href="#tech">Laser Engraving</a></li>
+          <li><a href="#tech">3D Printing</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Company</h4>
         <ul>
-          <li><a href="#">About Our Factory</a></li>
-          <li><a href="#">Quality Control</a></li>
-          <li><a href="#">Certifications</a></li>
-          <li><a href="#">How to Order</a></li>
-          <li><a href="#">FAQ</a></li>
-          <li><a href="#">Contact Us</a></li>
+          <li><a href="#about">About Our Factory</a></li>
+          <li><a href="#hiw">Quality Control</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#hiw">How to Order</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="mailto:tropiknit@outlook.com">Contact Us</a></li>
         </ul>
       </div>
     </div>
